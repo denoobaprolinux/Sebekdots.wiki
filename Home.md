@@ -33,8 +33,8 @@ Alternativa 2:
 
 Añadir el repositorio en pacman.conf:
 
-[chaotic-aur]
-Include = /etc/pacman.d/chaotic-mirrorlist 
+* [chaotic-aur]
+* Include = /etc/pacman.d/chaotic-mirrorlist 
 
 4. Clonar Sebekdots 2.2:
 
