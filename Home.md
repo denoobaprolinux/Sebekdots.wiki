@@ -81,7 +81,7 @@ Luego entra a la carpeta "themes" dentro de la ruta anterior y dale permisos de 
 
 15. Usa el botón de **Cambio de Tema de Waybar** para seleccionar otro tema y así escribir los cambios en el sistema
 
-16. Descarga un pack de íconos (recomendado [BeautySolar](https://store.kde.org/p/2037657/)) y luego de descomprimir la carpeta, la copias en la carpeta /home/user/.themes **(si no la tienes, créala)**
+16. Descarga un pack de íconos (recomendado [BeautySolar](https://store.kde.org/p/2037657/)) y luego de descomprimir la carpeta, la copias en la carpeta /home/user/.icons **(si no la tienes, créala)**
 
 17. Abre GTK Settings y selecciona tu pack de íconos.
 
