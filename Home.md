@@ -39,7 +39,7 @@ Añadir el repositorio en pacman.conf:
 
 4. Clonar Sebekdots 2.2:
 
-`git clone https://github.com/andrewsebek/Sebekdots`
+`git clone https://github.com/andrewsebek/Sebekdots.git`
 
 5. Instalar Dependencias:
 
