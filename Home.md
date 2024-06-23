@@ -1,4 +1,4 @@
-# Breve guía de instalación de Sebekdots 2.2
+# Breve guía de instalación de Sebekdots 3
 
 Este es tan sólo un texto muy breve de cómo instalar los dotfiles, y no pretende ser nada más. Para una mejor comprensión de la instalación, visita mi [canal de YouTube](https://www.youtube.com/@DeNoobAProEnLinux)
 
@@ -6,7 +6,7 @@ Este es tan sólo un texto muy breve de cómo instalar los dotfiles, y no preten
 
 1. Instalar cmake para poder instalar Yay
 
-`sudo pacman -S cmake git`
+`sudo pacman -S cmake`
 
 2. Instalar Yay
 
