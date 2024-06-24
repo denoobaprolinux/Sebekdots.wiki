@@ -67,13 +67,17 @@ Añadir el repositorio en pacman.conf:
 
 12. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
 
-`sudo chmod +x installupdates.sh launcher.sh launch.sh load.sh menubottom.sh menutop.sh reload.sh updates.sh wallpaper.sh`
+`sudo chmod +x hyproptions.sh installupdates.sh launcher.sh launch.sh load.sh menubottom.sh menutop.sh reload.sh updates.sh wallpaper.sh`
 
 Luego entra a la carpeta "themes" dentro de la ruta anterior y dale permisos de ejecución a themeswitcher.sh:
 
 `sudo chmod +x themeswitcher.sh`
 
-13. Vuelve a la carpeta anterior y ejecuta el script "wallpaper.sh" poniendo en una terminal:
+También debes darle permisos de ejecución a hyprctl.sh en la carpeta /home/user/.config/hypr:
+
+`sudo chmod +x hyprctl.sh`
+
+13. Vuelve a la carpeta /home/user/.config/waybar y ejecuta el script "wallpaper.sh" poniendo en una terminal:
 
 `./wallpaper.sh`
 
