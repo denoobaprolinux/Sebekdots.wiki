@@ -37,14 +37,14 @@ Añadir el repositorio en pacman.conf:
 >
 > Include = /etc/pacman.d/chaotic-mirrorlist 
 
-4. Clonar Sebekdots 2.2:
+4. Clonar Sebekdots:
 
 `git clone https://github.com/andrewsebek/Sebekdots.git`
 
 5. Instalar Dependencias:
 
-* `sudo pacman -S waybar nwg-look nwg-menu swaync rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie`
-* `yay -S hyprlock pywal`
+* `sudo pacman -S waybar nwg-look nwg-menu swaync rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal`
+* `yay -S hyprlock swayosd-git`
 
 6. Habilitar plugins en Hyprland y activar hyprexpo:
 
@@ -67,7 +67,7 @@ Añadir el repositorio en pacman.conf:
 
 12. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
 
-`sudo chmod +x hyproptions.sh installupdates.sh launcher.sh launch.sh load.sh menubottom.sh menutop.sh reload.sh updates.sh wallpaper.sh`
+`sudo chmod +x grimblast.sh hyproptions.sh installupdates.sh launcher.sh launch.sh load.sh menubottom.sh menutop.sh reload.sh updates.sh wallpaper.sh`
 
 Luego entra a la carpeta "themes" dentro de la ruta anterior y dale permisos de ejecución a themeswitcher.sh:
 
