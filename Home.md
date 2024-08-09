@@ -43,8 +43,8 @@ Añadir el repositorio en pacman.conf:
 
 5. Instalar Dependencias:
 
-* `sudo pacman -S waybar nwg-look nwg-menu swaync rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal`
-* `yay -S hyprlock swayosd-git`
+* `sudo pacman -S waybar nwg-look nwg-menu rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal`
+* `yay -S hyprlock swayosd-git swaync-git`
 
 6. Habilitar plugins en Hyprland y activar hyprexpo:
 
