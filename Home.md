@@ -55,17 +55,15 @@ Añadir el repositorio en pacman.conf:
 
 7. Crea la carpeta /home/user/Imágenes/Wallpapers y dentro de esa carpeta crea la carpeta "Set", y coloca un wallpaper allí
 
-8. Descomprime el archivo "neuropolitical.zip" y corta/copia su contenido a la carpeta "fonts" (debes crearla en /home/user/.local/share)
+8. Descomprime los archivos "neuropolitical.zip", "Monofur.zip" y "fast_hand.zip", y corta/copia su contenido a la carpeta "fonts" (debes crearla en /home/user/.local/share)
 
-9. Descomprime el archivo "Monofur.zip" y copia su contenido en /home/user/.local/share/fonts
-
-10. Entra en una terminal e instala las fuentes con el comando:
+9. Entra en una terminal e instala las fuentes con el comando:
 
 `fc-cache -f -v`
 
-11. Copia las carpetas **hypr, kitty, nwg-panel, rofi, sncabajo, sncarriba, wal y waybar** de /donde/clonaste/Sebekdots a /home/user/.config
+10. Copia las carpetas **hypr, kitty, nwg-panel, rofi, sncabajo, sncarriba, wal y waybar** de /donde/clonaste/Sebekdots a /home/user/.config
 
-12. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
+11. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
 
 `chmod +x grimblast.sh hyproptions.sh installupdates.sh launcher.sh launch.sh load.sh menubottom.sh menutop.sh menuleft.sh reload.sh updates.sh wallpaper.sh`
 
@@ -77,23 +75,23 @@ También debes darle permisos de ejecución a hyprctl.sh en la carpeta /home/use
 
 `chmod +x hyprctl.sh keybindings.sh`
 
-13. Vuelve a la carpeta /home/user/.config/waybar y ejecuta el script "wallpaper.sh" poniendo en una terminal:
+12. Vuelve a la carpeta /home/user/.config/waybar y ejecuta el script "wallpaper.sh" poniendo en una terminal:
 
 `./wallpaper.sh`
 
-14. Presiona el keybinding **Super + Shift + Q** para cargar la barra Waybar por defecto (Clásica - Abajo)
+13. Presiona el keybinding **Super + Shift + Q** para cargar la barra Waybar por defecto (Clásica - Abajo)
 
-15. Usa el botón de **Cambio de Tema de Waybar** para seleccionar otro tema y así escribir los cambios en el sistema
+14. Usa el botón de **Cambio de Tema de Waybar** para seleccionar otro tema y así escribir los cambios en el sistema
 
-16. Descomprime el archivo "candy-icons.tar.xz" y luego de descomprimir, copia su contenido en la carpeta /home/user/.icons **(si no la tienes, créala)**
+15. Descomprime el archivo "candy-icons.tar.xz" y luego de descomprimir, copia su contenido en la carpeta /home/user/.icons **(si no la tienes, créala)**
 
-17. Abre GTK Settings y selecciona tu pack de íconos.
+16. Abre GTK Settings y selecciona tu pack de íconos.
 
-18. Para que los indicadores en pantalla funcionen, debes habilitar el servicio. Para eso, ejecuta en terminal:
+17. Para que los indicadores en pantalla funcionen, debes habilitar el servicio. Para eso, ejecuta en terminal:
 
 `sudo systemctl enable --now swayosd-libinput-backend.service`
 
-19. Si necesitas ver la lista de atajos de teclado de Sebekdots, accede a la pantalla de ayuda presionando **Súper  + A** (Muy útil)
+18. Si necesitas ver la lista de atajos de teclado de Sebekdots, accede a la pantalla de ayuda presionando **Súper  + A** (Muy útil)
 
 **¡DISFRUTA TUS DOTFILES!**
 
