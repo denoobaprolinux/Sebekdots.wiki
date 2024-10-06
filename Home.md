@@ -61,7 +61,7 @@ Añadir el repositorio en pacman.conf:
 
 `fc-cache -f -v`
 
-10. Copia las carpetas **hypr, kitty, nwg-panel, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, wal y waybar** de /donde/clonaste/Sebekdots a /home/user/.config
+10. Copia las carpetas **hypr, kitty, nwg-panel, nwg-drawer, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, sncizq, wal y waybar** de /donde/clonaste/Sebekdots a /home/user/.config
 
 11. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
 
@@ -71,7 +71,7 @@ Luego entra a la carpeta "themes" dentro de la ruta anterior y dale permisos de 
 
 `chmod +x themeswitcher.sh`
 
-También debes darle permisos de ejecución a hyprctl.sh en la carpeta /home/user/.config/hypr:
+También debes darle permisos de ejecución a los scripts en la carpeta /home/user/.config/hypr:
 
 `chmod +x hyprctl.sh keybindings.sh`
 
