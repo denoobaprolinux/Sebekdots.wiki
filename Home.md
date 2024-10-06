@@ -1,4 +1,4 @@
-# Breve guía de instalación de Sebekdots 3
+# Breve guía de instalación de Sebekdots - Hyprland
 
 Este es tan sólo un texto muy breve de cómo instalar los dotfiles, y no pretende ser nada más. Para una mejor comprensión de la instalación, visita mi [canal de YouTube](https://www.youtube.com/@DeNoobAProEnLinux)
 
@@ -57,7 +57,7 @@ Añadir el repositorio en pacman.conf:
 
 8. Descomprime el archivo "neuropolitical.zip" y corta/copia su contenido a la carpeta "fonts" (debes crearla en /home/user/.local/share)
 
-9. Descarga una fuente [Nerd Font](https://www.nerdfonts.com/font-downloads) (Recomendada Iosevka Nerd Font) y cópiala en /home/user/.local/share/fonts
+9. Descomprime el archivo "Iosevka.zip y copia su contenido en /home/user/.local/share/fonts
 
 10. Entra en una terminal e instala las fuentes con el comando:
 
@@ -85,7 +85,7 @@ También debes darle permisos de ejecución a hyprctl.sh en la carpeta /home/use
 
 15. Usa el botón de **Cambio de Tema de Waybar** para seleccionar otro tema y así escribir los cambios en el sistema
 
-16. Descarga un pack de íconos (recomendado [BeautySolar](https://store.kde.org/p/2037657/)) y luego de descomprimir la carpeta, la copias en la carpeta /home/user/.icons **(si no la tienes, créala)**
+16. Descomprime el archivo "candy-icons.tar.xz" y luego de descomprimir, copia su contenido en la carpeta /home/user/.icons **(si no la tienes, créala)**
 
 17. Abre GTK Settings y selecciona tu pack de íconos.
 
@@ -93,7 +93,7 @@ También debes darle permisos de ejecución a hyprctl.sh en la carpeta /home/use
 
 `sudo systemctl enable --now swayosd-libinput-backend.service`
 
-19. Si necesitas ver la lista de atajos de teclado de Sebekdots, accede a la pantalla de ayuda presionando   + A (Muy útil)
+19. Si necesitas ver la lista de atajos de teclado de Sebekdots, accede a la pantalla de ayuda presionando **Súper  + A** (Muy útil)
 
 **¡DISFRUTA TUS DOTFILES!**
 
