@@ -61,7 +61,7 @@ Añadir el repositorio en pacman.conf:
 
 `fc-cache -f -v`
 
-10. Copia las carpetas **hypr, kitty, nwg-panel, rofi, sncabajo, sncarriba, wal y waybar** de /donde/clonaste/Sebekdots a /home/user/.config
+10. Copia las carpetas **hypr, kitty, nwg-panel, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, wal y waybar** de /donde/clonaste/Sebekdots a /home/user/.config
 
 11. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
 
