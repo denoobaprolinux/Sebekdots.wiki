@@ -43,7 +43,7 @@ Añadir el repositorio en pacman.conf:
 
 5. Instalar Dependencias:
 
-* `sudo pacman -S waybar nwg-look nwg-menu rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal`
+* `sudo pacman -S waybar nwg-look nwg-menu nwg-drawer rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal yad`
 * `yay -S hyprlock swayosd-git swaync-git`
 
 6. Habilitar plugins en Hyprland y activar hyprexpo:
@@ -67,27 +67,33 @@ Añadir el repositorio en pacman.conf:
 
 12. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
 
-`sudo chmod +x grimblast.sh hyproptions.sh installupdates.sh launcher.sh launch.sh load.sh menubottom.sh menutop.sh reload.sh updates.sh wallpaper.sh`
+`chmod +x grimblast.sh hyproptions.sh installupdates.sh launcher.sh launch.sh load.sh menubottom.sh menutop.sh menuleft.sh reload.sh updates.sh wallpaper.sh`
 
 Luego entra a la carpeta "themes" dentro de la ruta anterior y dale permisos de ejecución a themeswitcher.sh:
 
-`sudo chmod +x themeswitcher.sh`
+`chmod +x themeswitcher.sh`
 
 También debes darle permisos de ejecución a hyprctl.sh en la carpeta /home/user/.config/hypr:
 
-`sudo chmod +x hyprctl.sh`
+`chmod +x hyprctl.sh keybindings.sh`
 
 13. Vuelve a la carpeta /home/user/.config/waybar y ejecuta el script "wallpaper.sh" poniendo en una terminal:
 
 `./wallpaper.sh`
 
-14. Presiona el keybinding **Super + Shift + Q** para cargar la barra Waybar por defecto (Flotante/Clásica - Arriba)
+14. Presiona el keybinding **Super + Shift + Q** para cargar la barra Waybar por defecto (Clásica - Abajo)
 
 15. Usa el botón de **Cambio de Tema de Waybar** para seleccionar otro tema y así escribir los cambios en el sistema
 
 16. Descarga un pack de íconos (recomendado [BeautySolar](https://store.kde.org/p/2037657/)) y luego de descomprimir la carpeta, la copias en la carpeta /home/user/.icons **(si no la tienes, créala)**
 
 17. Abre GTK Settings y selecciona tu pack de íconos.
+
+18. Para que los indicadores en pantalla funcionen, debes habilitar el servicio. Para eso, ejecuta en terminal:
+
+`sudo systemctl enable --now swayosd-libinput-backend.service`
+
+19. Si necesitas ver la lista de atajos de teclado de Sebekdots, accede a la pantalla de ayuda presionando   + A (Muy útil)
 
 **¡DISFRUTA TUS DOTFILES!**
 
