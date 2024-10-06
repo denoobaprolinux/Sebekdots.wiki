@@ -57,7 +57,7 @@ Añadir el repositorio en pacman.conf:
 
 8. Descomprime el archivo "neuropolitical.zip" y corta/copia su contenido a la carpeta "fonts" (debes crearla en /home/user/.local/share)
 
-9. Descomprime el archivo "Iosevka.zip y copia su contenido en /home/user/.local/share/fonts
+9. Descomprime el archivo "Monofur.zip" y copia su contenido en /home/user/.local/share/fonts
 
 10. Entra en una terminal e instala las fuentes con el comando:
 
