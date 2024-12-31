@@ -1,97 +1,145 @@
-# Breve guía de instalación de Sebekdots - Hyprland
+# Instrucciones para instalar Sebekdots
 
-Este es tan sólo un texto muy breve de cómo instalar los dotfiles, y no pretende ser nada más. Para una mejor comprensión de la instalación, visita mi [canal de YouTube](https://www.youtube.com/@DeNoobAProEnLinux)
+Como no he creado un programa/script para instalar los dotfiles, he creado este tutorial paso a paso, ya probado en mi repositorio en español, para que puedas instalar estos dotfiles con éxito.
 
-## Pasos a seguir
+## Pasos:
 
-1. Instalar cmake para poder instalar Yay
+### 1. Instalar cmake para poder instalar Yay
 
 `sudo pacman -S cmake`
 
-2. Instalar Yay
+### 2. Instalar Yay
 
-Alternativa 1 (usé esta en el video):
+**Alternativa 1 (usé esta):**
 
-* `sudo pacman -S --needed git base-devel`
-* `git clone https://aur.archlinux.org/yay.git`
-* `cd yay`
-* `makepkg -si`
+`sudo pacman -S --needed git base-devel `
 
-Alternativa 2:
+`git clone https://aur.archlinux.org/yay.git `
 
-* `sudo pacman -S --needed git base-devel`
-* `git clone https://aur.archlinux.org/yay-bin.git`
-* `cd yay-bin`
-* `makepkg -si`
+`cd yay makepkg -si`
 
-3. Instalar Chaotic-AUR (página https://aur.chaotic.cx/):
+**Alternativa 2:**
 
-* `sudo pacman-key --recv-key 3056513887B78AEB --keyserver keyserver.ubuntu.com`
-* `sudo pacman-key --lsign-key 3056513887B78AEB`
-* `sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst'`
-* `sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'`
+`sudo pacman -S --needed git base-devel `
 
-Añadir el repositorio en pacman.conf:
+`git clone https://aur.archlinux.org/yay-bin.git `
 
-> [chaotic-aur]
->
-> Include = /etc/pacman.d/chaotic-mirrorlist 
+`cd yay-bin `
 
-4. Clonar Sebekdots:
+`makepkg -si`
 
-`git clone https://github.com/andrewsebek/Sebekdots.git`
+### 3. Instalar Chaotic-AUR (sitio web https://aur.chaotic.cx/):
 
-5. Instalar Dependencias:
+`sudo pacman-key --recv-key 3056513887B78AEB --keyserver keyserver.ubuntu.com `
 
-* `sudo pacman -S cliphist waybar nwg-look nwg-menu nwg-drawer rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal yad`
-* `yay -S hyprlock swayosd-git swaync-git`
+`sudo pacman-key --lsign-key 3056513887B78AEB `
 
-6. Habilitar plugins en Hyprland y activar hyprexpo:
+`sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst'`
 
-* `sudo pacman -S cpio meson`
-* `hyprpm update`
-* `hyprpm add https://github.com/hyprwm/hyprland-plugins`
-* `hyprpm enable hyprexpo`
+`sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'`
 
-7. Crea la carpeta /home/user/Imágenes/Wallpapers y dentro de esa carpeta crea la carpeta "Set", y coloca un wallpaper allí
+### 4. Añadir el repositorio a /etc/pacman.conf:
 
-8. Descomprime los archivos "neuropolitical.zip", "Monofur.zip" y "fast_hand.zip", y corta/copia su contenido a la carpeta "fonts" (debes crearla en /home/user/.local/share)
+**[chaotic-aur]**  
+**Include = /etc/pacman.d/chaotic-mirrorlist**
 
-9. Entra en una terminal e instala las fuentes con el comando:
+### 5. Clonar Sebekdots:
+
+`git clone https://github.com/denoobaprolinux/sebekdots-eng.git`
+
+### 6. Instalar dependencias:
+
+**Usando Pacman:**
+
+`sudo pacman -S nwg-clipman cliphist hyprpaper waybar nwg-look nwg-menu nwg-drawer rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal yad yay -S hyprlock swayosd-git swaync-git`
+
+Instalar waypaper usando pipx (recomendado - requiere pipx):
+
+`pipx install waypaper`
+
+También puedes instalar waypaper usando yay:
+
+`yay -S waypaper`
+
+Hyprpaper necesitará tener instaladas estas dependencias:
+
+    wayland
+    wayland-protocols
+    pango
+    cairo
+    file
+    libglvnd
+    libglvnd-core
+    libjpeg-turbo
+    libwebp
+    libjxl
+    hyprlang
+    hyprutils
+    hyprwayland-scanner
+    hyprgraphics
+
+Si no deseas usar Hyprpaper y prefieres usar swww como motor de fondo de pantalla, puedes omitir la instalación de esas dependencias, pero es probable que la mayoría ya estén en tu sistema al haber instalado Hyprland (guiño, guiño).
+
+**Compilar Eww:**
+
+[[Sigue este tutorial](https://elkowar.github.io/eww/)](https://elkowar.github.io/eww/)
+
+_**(puede tomar algo de tiempo compilar, sé paciente)**_
+
+### 7. Habilitar plugins en Hyprland y activar hyprexpo:
+
+`sudo pacman -S cpio meson `
+
+`hyprpm update `
+
+`hyprpm add https://github.com/hyprwm/hyprland-plugins `
+
+`hyprpm enable hyprexpo`
+
+### 8. Crear la carpeta /home/user/Images/Wallpapers y colocar un fondo de pantalla allí.
+
+**- Mientras estás en la carpeta home en una terminal:**
+
+`cd Images`
+
+`mkdir Wallpapers`
+
+Por supuesto, puedes crearla usando tu explorador de archivos favorito.
+
+### 9. Descomprimir los archivos "neuropolitical.zip", "Monofur.zip" y "fast_hand.zip", luego cortar/copiar su contenido a la carpeta "fonts" (créala en /home/user/.local/share).
+
+### 10. Ve a una terminal e instala las fuentes con el siguiente comando:
 
 `fc-cache -f -v`
 
-10. Copia las carpetas **hypr, kitty, nwg-panel, nwg-drawer, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, sncizq, wal y waybar** de /donde/clonaste/Sebekdots a /home/user/.config
+### 11. Copia las carpetas eww, hypr, kitty, nwg-panel, nwg-drawer, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, sncizq, wal y waybar de /donde/clonaste/Sebekdots a /home/user/.config.
 
-11. Abre una terminal y entra en la carpeta /home/user/.config/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
-
-`chmod +x *.sh`
-
-Luego entra a la carpeta "themes" dentro de la ruta anterior y dale permisos de ejecución a themeswitcher.sh:
+### 12. Abre una terminal y ve a la carpeta /home/user/.config/waybar y da permisos de ejecución a todos los scripts allí con el siguiente comando:
 
 `chmod +x *.sh`
 
-También debes darle permisos de ejecución a los scripts en la carpeta /home/user/.config/hypr:
+### 13. Luego ve a la carpeta "themes" dentro de la ruta anterior y da permisos de ejecución a themeswitcher.sh:
 
 `chmod +x *.sh`
 
-12. Vuelve a la carpeta /home/user/.config/waybar y ejecuta el script "wallpaper.sh" poniendo en una terminal:
+### 14. También debes dar permisos de ejecución a los scripts en la carpeta /home/user/.config/hypr:
 
-`./wallpaper.sh`
+`chmod +x *.sh`
 
-13. Presiona el keybinding **Super + Shift + Q** para cargar la barra Waybar por defecto (Clásica - Abajo)
+### 15. Ejecuta waypaper en una terminal y selecciona el fondo de pantalla que deseas.
 
-14. Usa el botón de **Cambio de Tema de Waybar** para seleccionar otro tema y así escribir los cambios en el sistema
+### 16. Presiona la combinación de teclas Super + Shift + Q para cargar la Waybar predeterminada (Clásica - Inferior).
 
-15. Descomprime el archivo "candy-icons.tar.xz" y luego de descomprimir, copia su contenido en la carpeta /home/user/.icons **(si no la tienes, créala)**
+### 17. Usa el botón de cambio de tema de Waybar para seleccionar otro tema y aplicar los cambios al sistema.
 
-16. Abre GTK Settings y selecciona tu pack de íconos.
+### 18. Descomprime el archivo "candy-icons.tar.xz" y, después de descomprimir, copia su contenido a la carpeta /home/user/.icons (créala si no la tienes).
 
-17. Para que los indicadores en pantalla funcionen, debes habilitar el servicio. Para eso, ejecuta en terminal:
+### 19. Abre la configuración de GTK y selecciona tu paquete de iconos.
+
+### 20. Para que los indicadores en pantalla funcionen, debes habilitar el servicio. Para hacerlo, ejecuta en una terminal:
 
 `sudo systemctl enable --now swayosd-libinput-backend.service`
 
-18. Si necesitas ver la lista de atajos de teclado de Sebekdots, accede a la pantalla de ayuda presionando **Súper  + A** (Muy útil)
+### 21. Si necesitas ver la lista de atajos de teclado de Sebekdots, accede a la pantalla de ayuda presionando Super + A (muy útil).
 
-**¡DISFRUTA TUS DOTFILES!**
-
+## ¡DISFRUTA TUS DOTFILES!
