@@ -1,6 +1,6 @@
 # Instrucciones para instalar Sebekdots
 
-Como no he creado un programa/script para instalar los dotfiles, he creado este tutorial paso a paso, ya probado en mi repositorio en español, para que puedas instalar estos dotfiles con éxito.
+Como no he creado un programa/script para instalar los dotfiles, he creado este tutorial paso a paso para que puedas instalar estos dotfiles con éxito.
 
 ## Pasos:
 
@@ -82,7 +82,7 @@ Si no deseas usar Hyprpaper y prefieres usar swww como motor de fondo de pantall
 
 **Compilar Eww:**
 
-[[Sigue este tutorial](https://elkowar.github.io/eww/)](https://elkowar.github.io/eww/)
+[Sigue este tutorial](https://elkowar.github.io/eww/)
 
 _**(puede tomar algo de tiempo compilar, sé paciente)**_
 
