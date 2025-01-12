@@ -51,7 +51,7 @@ Como no he creado un programa/script para instalar los dotfiles, he creado este 
 
 **Usando Pacman:**
 
-`sudo pacman -S nwg-clipman cliphist hyprpaper waybar nwg-look nwg-menu nwg-drawer rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal yad 
+`sudo pacman -S nwg-clipman cliphist hyprpaper waybar nwg-look nwg-menu nwg-drawer rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal yad`
 
 `yay -S hyprlock swayosd-git swaync-git`
 
