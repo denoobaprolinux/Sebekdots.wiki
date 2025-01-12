@@ -100,11 +100,11 @@ _**(puede tomar algo de tiempo compilar, sé paciente)**_
 
 `hyprpm enable hyprexpo`
 
-### 8. Crear la carpeta /home/user/Images/Wallpapers y colocar un fondo de pantalla allí.
+### 8. Crear la carpeta /home/user/Imágenes/Wallpapers y colocar un fondo de pantalla allí.
 
 **- Mientras estás en la carpeta home en una terminal:**
 
-`cd Images`
+`cd Imágenes`
 
 `mkdir Wallpapers`
 
