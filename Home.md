@@ -57,6 +57,8 @@ Como no he creado un programa/script para instalar los dotfiles, he creado este 
 
 Instalar waypaper usando pipx (recomendado - requiere pipx):
 
+`sudo pacman -S python-pipx`
+
 `pipx install waypaper`
 
 También puedes instalar waypaper usando yay:
