@@ -90,6 +90,12 @@ Si no deseas usar Hyprpaper y prefieres usar swww como motor de fondo de pantall
 
 _**(puede tomar algo de tiempo compilar, sé paciente)**_
 
+NOTA: Para instalar Eww necesitas instalar RUST:
+
+`curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+
+Sigue la instrucción en pantalla para agregar CARGO a tu path (con reiniciar la terminal, resuelves)
+
 ### 7. Habilitar plugins en Hyprland y activar hyprexpo:
 
 `sudo pacman -S cpio meson `
@@ -116,7 +122,7 @@ Por supuesto, puedes crearla usando tu explorador de archivos favorito.
 
 `fc-cache -f -v`
 
-### 11. Copia las carpetas eww, hypr, kitty, nwg-panel, nwg-drawer, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, sncizq, wal y waybar de /donde/clonaste/Sebekdots a /home/user/.config.
+### 11. Copia las carpetas eww, hypr, kitty, nwg-panel, nwg-drawer, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, sncizq, wal, waypaper y waybar de /donde/clonaste/Sebekdots a /home/user/.config.
 
 ### 12. Abre una terminal y ve a la carpeta /home/user/.config/waybar y da permisos de ejecución a todos los scripts allí con el siguiente comando:
 
@@ -132,13 +138,15 @@ Por supuesto, puedes crearla usando tu explorador de archivos favorito.
 
 ### 15. Ejecuta waypaper en una terminal y selecciona el fondo de pantalla que deseas.
 
-### 16. Presiona la combinación de teclas Super + Shift + Q para cargar la Waybar predeterminada (Clásica - Inferior).
+### 16. Presiona la combinación de teclas Super + Shift + Q para cargar la Waybar predeterminada (Clásica - Inferior). Si esto no funciona, ejecuta en una terminal:
+
+`waybar -c ~/.config/waybar/themes/abajoclasica/config -s ~/.config/waybar/themes/abajoclasica/style.css & disown`
 
 ### 17. Usa el botón de cambio de tema de Waybar para seleccionar otro tema y aplicar los cambios al sistema.
 
 ### 18. Descomprime el archivo "candy-icons.tar.xz" y, después de descomprimir, copia su contenido a la carpeta /home/user/.icons (créala si no la tienes).
 
-### 19. Abre la configuración de GTK y selecciona tu paquete de iconos.
+### 19. Abre la configuración de GTK y selecciona tu paquete de iconos, y el color del sistema (Prefer Dark)
 
 ### 20. Para que los indicadores en pantalla funcionen, debes habilitar el servicio. Para hacerlo, ejecuta en una terminal:
 
