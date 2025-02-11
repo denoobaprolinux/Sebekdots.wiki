@@ -86,7 +86,7 @@ NOTA: Para instalar Eww necesitas instalar RUST:
 
 Sigue la instrucción en pantalla para agregar CARGO a tu path (con reiniciar la terminal, resuelves)
 
-### 7. Habilitar plugins en Hyprland y activar hyprexpo:
+### 7. Habilitar plugins en Hyprland y activar hyprexpo: (OMITE ESTE PASO, HYPREXPO HA SIDO ELIMINADO DE MIS DOTFILES)
 
 `sudo pacman -S cpio meson `
 
