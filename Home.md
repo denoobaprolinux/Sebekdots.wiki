@@ -51,19 +51,9 @@ Como no he creado un programa/script para instalar los dotfiles, he creado este 
 
 **Usando Pacman:**
 
-`sudo pacman -S nwg-clipman cliphist hyprpaper waybar nwg-look nwg-menu nwg-drawer rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal yad`
+`sudo pacman -S nwg-clipman cliphist hyprpaper waybar nwg-look nwg-menu nwg-drawer rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie wallust yad`
 
-`yay -S hyprlock swayosd-git swaync-git`
-
-Instalar waypaper usando pipx (recomendado - requiere pipx):
-
-`sudo pacman -S python-pipx`
-
-`pipx install waypaper`
-
-También puedes instalar waypaper usando yay:
-
-`yay -S waypaper`
+`yay -S hyprlock swayosd-git swaync-git waytrogen` (usa trizen si ya tienes instalados mis dotfiles)
 
 Hyprpaper necesitará tener instaladas estas dependencias:
 
@@ -122,7 +112,7 @@ Por supuesto, puedes crearla usando tu explorador de archivos favorito.
 
 `fc-cache -f -v`
 
-### 11. Copia las carpetas eww, hypr, kitty, nwg-panel, nwg-drawer, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, sncizq, wal, waypaper y waybar de /donde/clonaste/Sebekdots a /home/user/.config.
+### 11. Copia las carpetas eww, hypr, kitty, nwg-panel, nwg-drawer, rofi, sncabajo, sncabajocentro, sncarriba, sncarribacentro, sncizq, wal, wallust y waybar de /donde/clonaste/Sebekdots a /home/user/.config.
 
 ### 12. Abre una terminal y ve a la carpeta /home/user/.config/waybar y da permisos de ejecución a todos los scripts allí con el siguiente comando:
 
